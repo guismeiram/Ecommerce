@@ -1,0 +1,16 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/Api/">
+    <Project Path="src/Ecommerce.Api/Ecommerce.Api.csproj" Id="55dc907d-8bee-444e-aaa7-8a21836a3474" />
+  </Folder>
+  <Folder Name="/src/Application/">
+    <Project Path="src/Ecommerce.Application/Ecommerce.Application.csproj" Id="2daa30c1-d16a-44b4-a570-c1ea9367d1e1" />
+  </Folder>
+  <Folder Name="/src/Domain/">
+    <Project Path="src/Ecommerce.Domain/Ecommerce.Domain.csproj" Id="2984ee82-68e6-41f4-b3fe-ab6589416a09" />
+  </Folder>
+  <Folder Name="/src/Infraestrutura/">
+    <Project Path="src/Ecommerce.Infraestrutura/Ecommerce.Infraestrutura.csproj" Id="19f7388b-444d-43ad-9aff-33623f034f0b" />
+  </Folder>
+  <Folder Name="/test/" />
+</Solution>
